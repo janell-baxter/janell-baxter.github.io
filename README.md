@@ -1,4 +1,8 @@
-# Programming Courses
+# Janell Baxter
+http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username={janell-baxter}&theme={default}
+http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username={janell-baxter}&theme={default}
+
+# Teaching: Programming Courses
 
 ## PROG 102 Code
 Discover how code can be used to create, communicate, and shape the world around us. Learn foundational programming concepts and computational thinking strategies while designing interactive projects and developing a portfolio of your work. Use algorithms, formal logic, quantitative information, and computational models to solve problems, represent relationships, and evaluate results. Critically examine how data-driven and algorithmic systems affect individuals, communities, and global, social, and political life, including issues of bias, privacy, access, and ethical responsibility. Through creative experimentation, problem-solving, and reflection, use code to explore real-world questions, challenges, and ideas.
