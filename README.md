@@ -1,8 +1,6 @@
 # Janell Baxter
 
-http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username={janell-baxter}&theme={default}
 
-http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username={janell-baxter}&theme={default}
 
 # Teaching: Programming Courses
 
