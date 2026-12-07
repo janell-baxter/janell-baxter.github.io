@@ -1,5 +1,5 @@
 # Programming Courses
-[Code](#code) | [Programming I](#programming-i) 
+
 ## PROG 102 Code
 Discover how code can be used to create, communicate, and shape the world around us. Learn foundational programming concepts and computational thinking strategies while designing interactive projects and developing a portfolio of your work. Use algorithms, formal logic, quantitative information, and computational models to solve problems, represent relationships, and evaluate results. Critically examine how data-driven and algorithmic systems affect individuals, communities, and global, social, and political life, including issues of bias, privacy, access, and ethical responsibility. Through creative experimentation, problem-solving, and reflection, use code to explore real-world questions, challenges, and ideas.
 
@@ -38,9 +38,11 @@ A game that demonstrates object-oriented programming principles inheritance, enc
 [C# Adventure Game](http://programmingisfun.com/learn/c-sharp-adventure-game)
 
 We started with this map on the whiteboard....
+
 <img width="400" height="385" alt="mapSmall" src="https://github.com/user-attachments/assets/e6c6da7c-992a-4b7f-afca-3cc9dafcfe36" />
 
 And now the game looks like this...
+
 <img width="400" height="400" alt="GameMapSmall" src="https://github.com/user-attachments/assets/9af74278-b156-4c61-8869-5726ed970a70" />
 
 #### Study Application
@@ -74,6 +76,7 @@ Improve your object-oriented programming skills and create applications that lev
 ### Example Assignments
 #### Oggle!
 A version of Boggle created with C# and WPF.
+
 <img width="400"  alt="Screenshot 2026-03-10 023350" src="https://github.com/user-attachments/assets/df687a15-0965-43e8-926d-e7f9707d474a" />
 
 #### XML Read Write Example
@@ -132,4 +135,4 @@ More projects on my [github repo site](https://github.com/janellbaxter?tab=repos
 * [Repos](https://github.com/ProgrammingCCC)
 
 
-[Top](#top) | [Code](#code) | [Programming I](#programming-i) 
+
