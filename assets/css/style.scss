@@ -31,14 +31,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
  a {
-  background-color: #B8C9A9;
-  color: white;
+  color: #B8C9A9;
 }
 
  a:hover {
-  background-color: #FAA1A1;
+  color: #FAA1A1;
 }
 
  a.active {
   background-color: #98AFE9;
+   color: white;
 }
