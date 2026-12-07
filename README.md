@@ -1,5 +1,6 @@
 # Janell Baxter
-
+A computing educator and creative technologist working at the intersection of computation, design, and human learning.
+More about me and my work at [janellbaxter.com](https://janellbaxter.com/)
 
 
 # Teaching: Programming Courses
