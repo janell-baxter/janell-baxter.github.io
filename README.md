@@ -12,7 +12,9 @@ Discover how code can be used to create, communicate, and shape the world around
 * Analyze how computational systems reflect, reproduce, or challenge social inequities and structures of power, including issues involving algorithmic bias, privacy, accessibility, representation, and unequal access.
 * Create, document, present, and reflect on a portfolio of computational projects that address real-world questions, challenges, or ideas.
 
-### Example Assignment
+### Example Assignments
+#### Course Portfolio
+[Example course portfolio](https://janell-baxter.github.io/PROG102Code/)
 #### JavaScript Site
 A [JavaScript site that is only one page](https://janell-baxter.github.io/JavaScriptDemoSiteSinglePage/).
 
@@ -30,7 +32,8 @@ This course is equivalent to [Illinois Articulation Initiative CS 911 Computer S
 * Create and present a portfolio of programming work that communicates technical decisions, development processes, and individual contributions.
 
 ### Example Assignments
-
+#### Course Portfolio
+[Example course portfolio](https://janell-baxter.github.io/PROG205ProgrammingI/)
 #### Adventure Game
 ![Image](http://programmingisfun.com/wp-content/uploads/2016/06/adventuregameprogress.png)
 
